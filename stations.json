@@ -170,7 +170,7 @@
       "slogan": "Keep The Beat Alive",
       "disableMetadata": false,
       "streamUrl": "https://kwmu.streamguys1.com/jazz-128",
-      "reverseMetadata": false,
+      "reverseMetadata": true,
       "useSeparateArtistTitle": false
     },
     {
