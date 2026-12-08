@@ -157,6 +157,7 @@
       "slogan": "The Christmas Station",
       "disableMetadata": false,
       "streamUrl": "http://10.1.1.6:8556/stream-icy.mp3",
+      "metadataXmlUrl": "http://10.1.1.6:8555/nowplaying.xml",
       "reverseMetadata": false,
       "useSeparateArtistTitle": false
     },
