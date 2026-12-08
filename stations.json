@@ -148,6 +148,19 @@
       "useSeparateArtistTitle": false
     },
     {
+      "frequency": 90.3,
+      "name": "Part 15 HD",
+      "genre": "Holly",
+      "callSign": "Holly",
+      "branding": "The Christmas Station",
+      "stationName": "WBGL",
+      "slogan": "The Christmas Station",
+      "disableMetadata": false,
+      "streamUrl": "http://10.1.1.6:8556/stream-icy.mp3",
+      "reverseMetadata": false,
+      "useSeparateArtistTitle": false
+    },
+    {
       "frequency": 90.7,
       "name": "HD1 KWMU",
       "genre": "St. Louis, MO",
